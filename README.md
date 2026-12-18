@@ -2,7 +2,7 @@
 
 **Eticas Foundation** | Community-led audit
 **Community partner:** Institut de les Desigualtats (Barcelona), with research by Miquel Ramos and his team
-**Status:** In progress. The full report covering all three cases is in preparation.
+**Status:** In progress. The full report covering all three cases is in preparation. This repository is its data annex.
 
 ---
 
@@ -18,7 +18,9 @@ This audit asks how much of online hate is the work of people and how much is th
 
 ---
 
-## Repository structure
+## What this repository holds
+
+This repository holds the data a reader needs to check our analysis or build on it. It does not hold the analysis itself. The report is published by Eticas Foundation.
 
 ```
 .
@@ -26,18 +28,12 @@ This audit asks how much of online hate is the work of people and how much is th
 │   └── codebook.md          # What each code means, and the exact prompts given to the model
 │
 ├── ceuta/
-│   ├── README.md            # About the Ceuta case study and its files
-│   ├── report/              # The case study, its numbers and figures
-│   ├── chart_data/          # The aggregate tables behind the charts
 │   ├── codebook.md          # What each code means, and the exact prompts given to the model
-│   ├── draft/               # Draft case study published in November 2026
-│   └── index.html, data/, codebook/, assets/, _site_src/   # the Ceuta pages of the website
+│   ├── tables/              # Aggregate tables behind the Ceuta figures
+│   └── README.md            # What each table holds, and its license
 │
-├── gender-ideology/
-│   └── codebook.md          # What each code means, and the exact prompts given to the model
-│
-├── index.html               # Website home page (GitHub Pages)
-└── report/, draft/, data/, codebook/   # Redirects from the website's earlier addresses
+└── gender-ideology/
+    └── codebook.md          # What each code means, and the exact prompts given to the model
 ```
 
 ---
@@ -60,6 +56,6 @@ Researchers who need row-level data for a specific question can contact Eticas F
 
 ## License
 
-See `ceuta/README.md` for the license and attribution of the Ceuta case study, its figures and its tables.
+See `ceuta/README.md` for the license and attribution of the Ceuta tables.
 
 The codes are a language model's first pass. Do not attribute hate to a named or identifiable account on the strength of these codes alone.
