@@ -16,7 +16,6 @@ TikTok videos and X posts that name Ceuta, posted from July to September 2026.
 | `ct_incidents.csv` | The events the clearly hateful videos showed, with videos and plays |
 | `ct_methods_flow_counts.csv` | The counts the Method section prints |
 | `ct_methods_qa.csv` | The method in steps: each step's question, answer and count |
-| `ct_partner_accounts.csv` | The community partner's key accounts: their Ceuta videos, codes and Ceuta-vs-other-posts ratio |
 | `ct_reach_share.csv` | Share of videos and of plays by group (news outlets, top creators, small creators, Spain, Morocco, ...) |
 | `ct_size_bands.csv` | Plays beyond the follower count, by creator size |
 | `ct_size_model.csv` | Plays against the creator's followers, one row per video (no IDs) |
