@@ -56,6 +56,6 @@ Researchers who need row-level data for a specific question can contact Eticas F
 
 ## License
 
-See `ceuta/README.md` for the license and attribution of the Ceuta tables.
+The codebooks and tables are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The attribution of the Ceuta tables is in `ceuta/README.md`; for the rest: *Eticas Foundation*.
 
 The codes are a language model's first pass. Do not attribute hate to a named or identifiable account on the strength of these codes alone.
